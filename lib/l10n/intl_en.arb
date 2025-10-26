@@ -1,0 +1,79 @@
+{
+  "@@locale": "en",
+  "appName": "My Flutter Base",
+  "welcome": "Welcome",
+  "loading": "Loading...",
+  "retry": "Retry",
+  "cancel": "Cancel",
+  "ok": "OK",
+  "save": "Save",
+  "delete": "Delete",
+  "edit": "Edit",
+  "confirm": "Confirm",
+  "error": "Error",
+  "network_error": "Network connection failed. Please try again.",
+  "unknown_error": "Something went wrong. Please try again later.",
+
+  "login_title": "Login",
+  "login_description": "Please sign in to continue.",
+  "login_email": "Email",
+  "login_password": "Password",
+  "login_button": "Sign In",
+  "login_with_google": "Sign in with Google",
+  "login_with_apple": "Sign in with Apple",
+  "login_forgot_password": "Forgot password?",
+  "login_no_account": "Don't have an account?",
+  "login_register_now": "Register now",
+
+  "register_title": "Register",
+  "register_description": "Create your account.",
+  "register_name": "Full Name",
+  "register_email": "Email",
+  "register_password": "Password",
+  "register_confirm_password": "Confirm Password",
+  "register_button": "Sign Up",
+  "register_success": "Registration successful! Please check your email.",
+
+  "verify_email_title": "Verify your email",
+  "verify_email_description": "We’ve sent a verification link to your email. Please confirm to continue.",
+  "verify_email_button": "I’ve verified my email",
+  "verify_email_resend": "Resend email",
+
+  "profile_title": "Profile",
+  "profile_edit": "Edit Profile",
+  "profile_name": "Name",
+  "profile_email": "Email",
+  "profile_update_success": "Profile updated successfully.",
+
+  "logout": "Logout",
+  "logout_confirm": "Are you sure you want to log out?",
+
+  "splash_message": "Initializing application...",
+  "onboarding_skip": "Skip",
+  "onboarding_next": "Next",
+  "onboarding_done": "Get Started",
+
+  "home_title": "Home",
+  "home_welcome": "Welcome back, {name}!",
+  "@home_welcome": {
+    "description": "Personalized welcome message with user name",
+    "placeholders": {
+      "name": {}
+    }
+  },
+  "version": "Version {version}",
+    "@version": {
+        "description": "App version display",
+        "placeholders": {
+        "version": {}
+        }
+    },
+  "notifySuccessTitle": "Success",
+  "notifyErrorTitle": "Error",
+  "notifyWarningTitle": "Warning",
+  "notifyInfoTitle": "Information",
+  "notifySuccessMessage": "The operation completed successfully.",
+  "notifyErrorMessage": "An error occurred during the operation.",
+  "notifyWarningMessage": "Please be cautious while performing this operation.",
+  "notifyInfoMessage": "Here is some important information regarding the operation."
+}

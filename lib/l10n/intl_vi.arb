@@ -1,0 +1,79 @@
+{
+  "@@locale": "vi",
+  "appName": "Nền tảng Flutter Base",
+  "welcome": "Chào mừng",
+  "loading": "Đang tải...",
+  "retry": "Thử lại",
+  "cancel": "Hủy",
+  "ok": "Đồng ý",
+  "save": "Lưu",
+  "delete": "Xóa",
+  "edit": "Chỉnh sửa",
+  "confirm": "Xác nhận",
+  "error": "Lỗi",
+  "network_error": "Kết nối mạng không ổn định. Vui lòng thử lại.",
+  "unknown_error": "Đã xảy ra lỗi. Vui lòng thử lại sau.",
+
+  "login_title": "Đăng nhập",
+  "login_description": "Vui lòng đăng nhập để tiếp tục.",
+  "login_email": "Email",
+  "login_password": "Mật khẩu",
+  "login_button": "Đăng nhập",
+  "login_with_google": "Đăng nhập bằng Google",
+  "login_with_apple": "Đăng nhập bằng Apple",
+  "login_forgot_password": "Quên mật khẩu?",
+  "login_no_account": "Chưa có tài khoản?",
+  "login_register_now": "Đăng ký ngay",
+
+  "register_title": "Đăng ký",
+  "register_description": "Tạo tài khoản mới của bạn.",
+  "register_name": "Họ và tên",
+  "register_email": "Email",
+  "register_password": "Mật khẩu",
+  "register_confirm_password": "Xác nhận mật khẩu",
+  "register_button": "Đăng ký",
+  "register_success": "Đăng ký thành công! Vui lòng kiểm tra email để xác thực.",
+
+  "verify_email_title": "Xác minh email",
+  "verify_email_description": "Chúng tôi đã gửi liên kết xác minh đến email của bạn. Hãy xác nhận để tiếp tục.",
+  "verify_email_button": "Tôi đã xác minh",
+  "verify_email_resend": "Gửi lại email",
+
+  "profile_title": "Hồ sơ cá nhân",
+  "profile_edit": "Chỉnh sửa hồ sơ",
+  "profile_name": "Họ tên",
+  "profile_email": "Email",
+  "profile_update_success": "Cập nhật hồ sơ thành công.",
+
+  "logout": "Đăng xuất",
+  "logout_confirm": "Bạn có chắc chắn muốn đăng xuất không?",
+
+  "splash_message": "Đang khởi tạo ứng dụng...",
+  "onboarding_skip": "Bỏ qua",
+  "onboarding_next": "Tiếp tục",
+  "onboarding_done": "Bắt đầu ngay",
+
+  "home_title": "Trang chủ",
+  "home_welcome": "Chào mừng trở lại, {name}!",
+  "@home_welcome": {
+    "description": "Thông điệp chào mừng có tên người dùng",
+    "placeholders": {
+      "name": {}
+    }
+  },
+  "version": "Phiên bản {version}",
+  "@version": {
+    "description": "Hiển thị phiên bản ứng dụng",
+    "placeholders": {
+      "version": {}
+    }
+  },
+  "notifySuccessTitle": "Thành công",
+  "notifyErrorTitle": "Lỗi",
+  "notifyWarningTitle": "Cảnh báo",
+  "notifyInfoTitle": "Thông tin",
+  "notifySuccessMessage": "Hoạt động đã hoàn tất thành công.",
+  "notifyErrorMessage": "Đã xảy ra lỗi trong quá trình thực hiện.",
+  "notifyWarningMessage": "Vui lòng cẩn thận khi thực hiện hoạt động này.",
+  "notifyInfoMessage": "Đây là một số thông tin quan trọng liên quan đến hoạt động."
+}
